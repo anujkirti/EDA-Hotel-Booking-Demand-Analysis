@@ -1,0 +1,54 @@
+2. Enter your project folder
+Open the VS Code terminal and execute:
+cd EDA-Hotel-Booking-Demand-Analysis
+
+
+Check your location:
+pwd
+
+
+Expected output:
+/home/workspace/my-project/EDA-Hotel-Booking-Demand-Analysis
+
+
+Now check the files:
+ls
+
+
+3. Install Python dependencies
+Execute these commands one by one:
+
+Create virtual environment
+python3 -m venv .venv
+
+
+Activate virtual environment
+source .venv/bin/activate
+
+
+Upgrade pip
+python -m pip install --upgrade pip
+
+
+Install all required libraries
+pip install -r requirements.txt
+
+
+Register Jupyter kernel
+python -m ipykernel install --user --name hotel-booking-eda --display-name "Python (Hotel Booking EDA)"
+
+
+4. Add your actual dataset
+Important – Dataset missing in screenshot
+Your screenshot currently shows only DOWNLOAD_DATASET.md inside the dataset folder.
+
+You must also place your actual Kaggle CSV file there.
+
+The required location is:
+dataset/
+├── hotel_bookings.csv
+└── DOWNLOAD_DATASET.md
+
+
+Download it from:
+Hotel Booking Demand – Kaggle
