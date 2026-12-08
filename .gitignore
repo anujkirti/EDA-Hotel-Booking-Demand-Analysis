@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+dataset/hotel_bookings.csv
+outputs/charts/*
+!outputs/charts/.gitkeep
+outputs/interactive/*
+!outputs/interactive/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
